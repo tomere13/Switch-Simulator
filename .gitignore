@@ -1,0 +1,9 @@
+# Ignore compiled executable
+switch_simulator
+
+# Ignore object files and dependency files
+*.o
+*.d
+
+# Ignore PCAP files (e.g., captured network traffic)
+*.pcap
